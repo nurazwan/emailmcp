@@ -8,3 +8,48 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows system files
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Additional Python artifacts
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+pip-wheel-metadata/
+.python-version
+
+# Environment files
+.env
+.env.*
+*.env
+env/
+ENV/
+env.bak/
+venv/
+venv.bak/
+.venv.bak/
+
+# Test output
+test-results/
+junit.xml
+nosetests.xml
+
+# Backup and temp files
+*.bak
+*.tmp
+*~
+*.orig
+*.old
